@@ -23,6 +23,7 @@ c. Password must have a minimum of 6 characters.
 d. Password must have one number.
 
 This field must not be empty upon clicking the submit button. 
+
 **8. Verify Password:** This password must match the first password. This field must not be empty upon clicking the submit button. 
 
 
